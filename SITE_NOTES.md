@@ -1,5 +1,11 @@
 # Site notes
 
-This is a buildless static GitHub Pages site. `index.html` contains the app overview and coverage; `privacy.html` and `terms.html` contain the shared legal documents; `contact.html`, `responsible-play.html`, and `404.html` are standalone pages. `styles.css` is shared by every page, and `site.js` handles the copy-email button and the future California Play link. Images are in `assets/`.
+This is a buildless static GitHub Pages site. `data/apps.json` is the source for app cards, the home page's primary Play link, and the Apps covered tables on the privacy and terms pages. The hand-written fields are `brand`, `pitch`, `tags`, and `fallbackIcon`; the sync manages `title`, `icon`, `playUrl`, and `status`.
 
-To add the California Play link, put its URL in the existing `data-play-url` attribute on the Coming soon pill in `index.html`. The script turns it into a Play link. For another app, add an app card to `index.html`, using a normal Play link if available or a disabled Coming soon label if not. Add a row to the Apps covered table in both `privacy.html` and `terms.html` with its store title, package name, and Play link or Coming soon status. Update the shared policy text if the new app's practices require it.
+The **Sync app names and icons** GitHub Action runs daily at 06:17 UTC, on request, and when the catalog or sync script changes on `main`. It reads each listing from Google Play and commits `data/apps.json` only when an app changes. A 404 marks an app as coming soon; other errors leave its previous data intact. The site fetches the catalog without caching, so changes appear after the action publishes them.
+
+To run the sync now, open GitHub **Actions › Sync app names and icons › Run workflow**, or run `python3 scripts/sync_play.py` locally.
+
+To add an app, add an entry to `data/apps.json` with its `package`, `brand`, `pitch`, `tags`, and `fallbackIcon`. Also provide an initial `title`, set `icon` to the fallback icon, `playUrl` to an empty string, and `status` to `coming`. The sync fills in the Play-owned fields once the listing is live. Update the policy text if the new app's practices require it.
+
+The static cards in `index.html` and table rows in `privacy.html` and `terms.html` remain visible without JavaScript or if the catalog cannot be fetched. Refresh this fallback HTML now and then; visitors with JavaScript see the JSON data.
