@@ -33,6 +33,28 @@
       "fallbackIcon": "assets/icon-wincheck-tx.png",
       "playUrl": "",
       "status": "coming"
+    },
+    {
+      "package": "com.luckmaster.wincheck.fl",
+      "brand": "WinCheck FL",
+      "title": "FL - Lottery Ticket Scanner",
+      "pitch": "A Florida edition for the games you follow.",
+      "tags": ["Florida", "Draw games"],
+      "icon": "assets/icon-wincheck-fl.png",
+      "fallbackIcon": "assets/icon-wincheck-fl.png",
+      "playUrl": "",
+      "status": "coming"
+    },
+    {
+      "package": "com.luckmaster.wincheck.ct",
+      "brand": "WinCheck CT",
+      "title": "CT - Lottery Ticket Scanner",
+      "pitch": "A Connecticut edition for the games you follow.",
+      "tags": ["Connecticut", "Draw games"],
+      "icon": "assets/icon-wincheck-ct.png",
+      "fallbackIcon": "assets/icon-wincheck-ct.png",
+      "playUrl": "",
+      "status": "coming"
     }
   ]
 }
