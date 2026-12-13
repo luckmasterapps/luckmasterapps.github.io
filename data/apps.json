@@ -22,6 +22,17 @@
       "fallbackIcon": "assets/icon-wincheck-ca.png",
       "playUrl": "",
       "status": "coming"
+    },
+    {
+      "package": "com.luckmaster.wincheck.tx",
+      "brand": "WinCheck TX",
+      "title": "TX - Lottery Ticket Scanner",
+      "pitch": "A Texas edition for the games you follow.",
+      "tags": ["Texas", "Draw games"],
+      "icon": "assets/icon-wincheck-tx.png",
+      "fallbackIcon": "assets/icon-wincheck-tx.png",
+      "playUrl": "",
+      "status": "coming"
     }
   ]
 }
