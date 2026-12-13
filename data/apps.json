@@ -1,12 +1,15 @@
 {
-  "updated": "2026-11-29T00:00:00Z",
+  "updated": "2026-12-13T21:56:16Z",
   "apps": [
     {
       "package": "com.luckmaster.wincheck.usa",
       "brand": "WinCheck USA",
-      "title": "Lottery Ticket Scanner - USA",
+      "title": "Lottery Scanner: Scan Tickets",
       "pitch": "Check tickets and follow draw games across the country.",
-      "tags": ["45 states + D.C.", "70+ state draw games"],
+      "tags": [
+        "45 states + D.C.",
+        "70+ state draw games"
+      ],
       "icon": "https://play-lh.googleusercontent.com/Ncusu-StN3LhPOwqCZQOi2Ort1_-dos-raCbgGyRx99rjdFevBF9pSdsoBJft9EEqTwGRGRCXCTufll-sWV7pQ=s512",
       "fallbackIcon": "assets/icon-wincheck-usa.png",
       "playUrl": "https://play.google.com/store/apps/details?id=com.luckmaster.wincheck.usa",
@@ -17,7 +20,10 @@
       "brand": "WinCheck CA",
       "title": "CA - Lottery Ticket Scanner",
       "pitch": "A California edition for the games you follow.",
-      "tags": ["California", "Draw games"],
+      "tags": [
+        "California",
+        "Draw games"
+      ],
       "icon": "assets/icon-wincheck-ca.png",
       "fallbackIcon": "assets/icon-wincheck-ca.png",
       "playUrl": "",
@@ -28,7 +34,10 @@
       "brand": "WinCheck TX",
       "title": "TX - Lottery Ticket Scanner",
       "pitch": "A Texas edition for the games you follow.",
-      "tags": ["Texas", "Draw games"],
+      "tags": [
+        "Texas",
+        "Draw games"
+      ],
       "icon": "assets/icon-wincheck-tx.png",
       "fallbackIcon": "assets/icon-wincheck-tx.png",
       "playUrl": "",
@@ -39,7 +48,10 @@
       "brand": "WinCheck FL",
       "title": "FL - Lottery Ticket Scanner",
       "pitch": "A Florida edition for the games you follow.",
-      "tags": ["Florida", "Draw games"],
+      "tags": [
+        "Florida",
+        "Draw games"
+      ],
       "icon": "assets/icon-wincheck-fl.png",
       "fallbackIcon": "assets/icon-wincheck-fl.png",
       "playUrl": "",
@@ -50,7 +62,10 @@
       "brand": "WinCheck CT",
       "title": "CT - Lottery Ticket Scanner",
       "pitch": "A Connecticut edition for the games you follow.",
-      "tags": ["Connecticut", "Draw games"],
+      "tags": [
+        "Connecticut",
+        "Draw games"
+      ],
       "icon": "assets/icon-wincheck-ct.png",
       "fallbackIcon": "assets/icon-wincheck-ct.png",
       "playUrl": "",
