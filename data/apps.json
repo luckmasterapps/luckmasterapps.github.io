@@ -70,6 +70,20 @@
       "fallbackIcon": "assets/icon-wincheck-ct.png",
       "playUrl": "",
       "status": "coming"
+    },
+    {
+      "package": "com.luckmaster.wincheck.canada",
+      "brand": "WinCheck Canada",
+      "title": "WinCheck Canada - Lottery Ticket Scanner",
+      "pitch": "A Canadian edition for Lotto Max, Lotto 6/49 and your province's games.",
+      "tags": [
+        "Canada",
+        "Draw games"
+      ],
+      "icon": "assets/icon-wincheck-canada.png",
+      "fallbackIcon": "assets/icon-wincheck-canada.png",
+      "playUrl": "",
+      "status": "coming"
     }
   ]
 }
