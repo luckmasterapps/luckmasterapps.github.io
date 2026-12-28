@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-19T12:29:37Z",
+  "updated": "2026-12-28T16:55:52Z",
   "apps": [
     {
       "package": "com.luckmaster.wincheck.usa",
       "brand": "WinCheck USA",
-      "title": "Lottery Scanner: Scan Tickets",
+      "title": "Lottery Results: Scan Tickets",
       "pitch": "Check tickets and follow draw games across the country.",
       "tags": [
         "45 states + D.C.",
         "70+ state draw games"
       ],
-      "icon": "https://play-lh.googleusercontent.com/Ncusu-StN3LhPOwqCZQOi2Ort1_-dos-raCbgGyRx99rjdFevBF9pSdsoBJft9EEqTwGRGRCXCTufll-sWV7pQ=s512",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY89TsaN-A-GlTeKo2Ups3X8rXmg0_dBPXqfvpb5F_dd-CMhc659qpGOVDsYFs-HWjwQxIymdkER4g8SDLZTLEIfsLDk-8P=s512",
       "fallbackIcon": "assets/icon-wincheck-usa.png",
       "playUrl": "https://play.google.com/store/apps/details?id=com.luckmaster.wincheck.usa",
       "status": "live"
@@ -24,7 +24,7 @@
         "California",
         "Draw games"
       ],
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbLkCbsrwykje-bVJznVLkrhXlJ96xtWRctM5QKxdak9IdvQwTVp8kCPOl17t-CaZaKHDchcdyjejT5gl4y3OPFYue_hsw=s512",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbOL30EIRFVE95iOwA0hyrU13vnjUbIeIVNQA9NKo9ZsXPmZ19M5XixFI84I3_JrKXh3byBqf_FEbfojSuOk515LPxWDQ=s512",
       "fallbackIcon": "assets/icon-wincheck-ca.png",
       "playUrl": "https://play.google.com/store/apps/details?id=com.luckmaster.wincheck.ca",
       "status": "live"
