@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-28T16:55:52Z",
+  "updated": "2026-12-31T14:42:46Z",
   "apps": [
     {
       "package": "com.luckmaster.wincheck.usa",
       "brand": "WinCheck USA",
-      "title": "Lottery Results: Scan Tickets",
+      "title": "Lottery Scanner: Scan Tickets",
       "pitch": "Check tickets and follow draw games across the country.",
       "tags": [
         "45 states + D.C.",
